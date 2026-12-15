@@ -25,14 +25,23 @@
                                           </div>
                                           <div class="c-info">
                                               <span class="c-info__summary">
-                                                  Seul l'adresse e-mail est nécessaire pour voue connecter sur cet environnement.
+                                                  Seule l'adresse e-mail est nécessaire pour vous
+                              connecter à cet environnement.
                                               </span>
                                               <div class="c-info__detail">
                                                   <p>
-                                                      Si vous choisissez un Prénom et un Nom, ces informations seront sauvegardées et utilisées pour les prochaines connexion avec cette adresse e-mail.
+                                                      Si vous renseignez un prénom et un nom, ces
+                                  informations seront enregistrées et réutilisées
+                                  lors de vos prochaines connexions avec cette
+                                  adresse e-mail.
                                                   </p>
                                                   <p>
-                                                      Si vous laissez les champs vide, les Prénoms et Noms ceux sauvegardés précédemment, ou des valeurs aléatoire si c'est la première connexion avec cette adresse-email.
+                                                      Si vous laissez ces champs vides, le prénom et
+                                  le nom enregistrés lors d’une précédente
+                                  connexion seront conservés. S’il s’agit de
+                                  votre première connexion avec cette adresse
+                                  e-mail, des valeurs aléatoires seront
+                                  attribuées.
                                                   </p>
                                               </div>
                                           </div>
@@ -95,14 +104,23 @@
                                           </div>
                                           <div class="c-info">
                                               <span class="c-info__summary">
-                                                  Seul l'adresse e-mail est nécessaire pour voue connecter sur cet environnement.
+                                                  Seule l'adresse e-mail est nécessaire pour vous
+                              connecter à cet environnement.
                                               </span>
                                               <div class="c-info__detail">
                                                   <p>
-                                                      Si vous choisissez un Prénom et un Nom, ces informations seront sauvegardées et utilisées pour les prochaines connexion avec cette adresse e-mail.
+                                                      Si vous renseignez un prénom et un nom, ces
+                                  informations seront enregistrées et réutilisées
+                                  lors de vos prochaines connexions avec cette
+                                  adresse e-mail.
                                                   </p>
                                                   <p>
-                                                      Si vous laissez les champs vide, les Prénoms et Noms ceux sauvegardés précédemment, ou des valeurs aléatoire si c'est la première connexion avec cette adresse-email.
+                                                      Si vous laissez ces champs vides, le prénom et
+                                  le nom enregistrés lors d’une précédente
+                                  connexion seront conservés. S’il s’agit de
+                                  votre première connexion avec cette adresse
+                                  e-mail, des valeurs aléatoires seront
+                                  attribuées.
                                                   </p>
                                               </div>
                                           </div>
