@@ -404,9 +404,9 @@ json-log-formatter==1.2.1 \
     --hash=sha256:1d4fd14495ad7e694aa576259ba81acaa69e6945d9d780f32ed25373d7d5ae93 \
     --hash=sha256:1e40432466c911ba2d106a302314b1c3b0019de44c762bef94e8f23138a415a7
     # via django-datadog-logger
-jwcrypto==1.6.3 \
-    --hash=sha256:36c4e1a187a034b7f14172c88970d8c6e0cdbc411eef1adcd6bf289ec2ae7598 \
-    --hash=sha256:a1e7c6bfffc40c57e2994271834eed1ba87184b1c211a1c817a28ecc88b0f569
+jwcrypto==1.6.4 \
+    --hash=sha256:b5d6b9cd00b8642550d3e456120496ec39a9f687e4573be3b97f35683887f07d \
+    --hash=sha256:dfa8f1dba22455603b9edda1ef3c07e0a2ac7e2059b4b8ca05b1830a29b7eb9e
     # via django-oauth-toolkit
 oauthlib==4.0.1 \
     --hash=sha256:3d73febdb6faa00f277c81fb04be7b7586fb96fc3b7f0b9c772dada69a25ede7 \
